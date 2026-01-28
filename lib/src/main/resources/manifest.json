@@ -1,0 +1,18 @@
+{
+	"Group": "org.drennen",
+	"Name": "Web Map Mod",
+	"Version": "0.1.0",
+	"Description": "Collects chunk data and exposes it over HTTP.",
+	"Authors": [
+		{
+			"Name": "Drennen Dooms"
+		}
+	],
+	"Website": "https://drennendooms.com",
+	"ServerVersion": "*",
+	"Dependencies": {},
+	"OptionalDependencies": {},
+	"DisabledByDefault": false,
+	"IncludesAssetPack": false,
+	"Main": "org.drennen.MapModPlugin"
+}
